@@ -1,0 +1,72 @@
+
+# ATS Resume Scorer
+# Combined Backend + Frontend Dependencies
+#
+# Install:
+# pip install -r requirements.txt
+#
+# Download spaCy model:
+# python -m spacy download en_core_web_md
+
+
+# ─────────────────────────────────
+# Backend: Web Framework
+# ─────────────────────────────────
+
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+python-multipart>=0.0.9
+python-dotenv>=1.0
+
+
+# ─────────────────────────────────
+# Backend: OpenAI API
+# ─────────────────────────────────
+
+openai>=2.0.0
+
+
+# ─────────────────────────────────
+# Backend: NLP / Machine Learning
+# ─────────────────────────────────
+
+spacy>=3.7,<4.0
+sentence-transformers>=2.5
+numpy>=1.26
+rapidfuzz>=3.6
+
+
+# ─────────────────────────────────
+# Backend: File Parsing
+# ─────────────────────────────────
+
+pdfplumber>=0.11
+PyPDF2>=3.0
+python-docx>=1.1
+python-magic>=0.4.27
+
+
+# ─────────────────────────────────
+# Backend: PDF Report Generation
+# ─────────────────────────────────
+
+jinja2>=3.1
+weasyprint>=60.0
+
+
+# ─────────────────────────────────
+# Backend: External Services
+# ─────────────────────────────────
+
+httpx>=0.27
+PyJWT[crypto]>=2.8
+
+
+# ─────────────────────────────────
+# Frontend: Streamlit
+# ─────────────────────────────────
+
+streamlit>=1.32
+requests>=2.31
+supabase>=2.4
