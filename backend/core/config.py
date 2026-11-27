@@ -40,7 +40,7 @@ APP_DESCRIPTION = (
 # =====================================================
 
 ALLOWED_ORIGINS = [
-    "https://appapppy-ktwxupi73vqhjzweksze9d.streamlit.app"
+    "http://localhost:3000"
 ]
 
 
